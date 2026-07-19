@@ -1,0 +1,19 @@
+@dir: msp/out/$(MSP_OUT_DIR)
+lib/libax_ae.so
+lib/libax_awb.so
+lib/libax_af.so
+lib/libax_audio_3a.so
+lib/libax_audio.so
+lib/libax_engine_tiny.so lib/libax_engine.so
+lib/libax_interpreter.so
+lib/libax_ives.so
+lib/libax_ivps.so
+lib/libax_mipi.so
+lib/libax_nt_ctrl.so
+lib/libax_nt_stream.so
+lib/libax_proton.so
+lib/libax_sys.so
+lib/libax_venc.so
+lib/libax_opal.so
+lib/libax_skel.so
+lib/libax_faac.so

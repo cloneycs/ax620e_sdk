@@ -1,0 +1,11 @@
+@dir: kernel/osdrv/out/$(OSDRV_OUT_DIR)
+ko/*.ko ko/
+
+@dir: rootfs/rootfs
+opt/scripts/* scripts/
+
+@dir: build/projects
+$(PROJECT)/soc/scripts/* scripts/
+
+@dir: build/out/$(PROJECT)/objs/kernel/linux
+ko/*.ko ko/
