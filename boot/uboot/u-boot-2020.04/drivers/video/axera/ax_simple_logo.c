@@ -489,7 +489,7 @@ static void set_logo_mode(u32 devid, u32 type)
 	env_save();
 }
 
-// ### SIPEED EDIT ###
+// TODO: using another user key to trigger upgrade, not the boot key, because the boot key is used to enter the bootloader.
 static int check_and_config_upgrade(void)
 {
 	uint32_t val = 0;
@@ -502,7 +502,8 @@ static int check_and_config_upgrade(void)
 
 	val = readl(0x600108c);
 	val = readl(0x600108c);
-	int boot_key = (val >> 2) & 0x01;
+	// int boot_key = (val >> 2) & 0x01;
+	int boot_key = 1;
 
 	char *_bootargs = NULL;
 	_bootargs = env_get("bootargs");

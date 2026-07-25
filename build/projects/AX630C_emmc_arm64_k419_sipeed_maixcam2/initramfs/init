@@ -231,6 +231,8 @@ done
 
 if [[ "${boot_key}" -eq 1 || -e /boot/rec ]]
 then
+    echo "[initramfs] $boot key: ${boot_key}"
+    cat /boot/rec
     check_sd_upgrade
     msc
 fi
